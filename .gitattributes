@@ -1,0 +1,2 @@
+data/raw/day.csv -text
+*.ipynb text eol=lf
